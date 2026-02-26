@@ -7,11 +7,11 @@ import org.springframework.web.bind.annotation.RestController;
   public class CseController {
    @GetMapping("/home")
    public String disk() {
-	   return "Welcome to CSE Jenkins";
+	   return "Designed By 23MH1A0525";
    }
    
    @GetMapping("/cse")
    public String cse() {
-	   return "Welcome to Aditya University";
+	   return "Developed by Ganeshprabha";
    }
 }
